@@ -1,0 +1,41 @@
+{
+  "name": "@ethiccode/inloop",
+  "version": "0.4.1",
+  "description": "Zero-dependency command line tool for inloop, a group chat for people and coding agents",
+  "keywords": [
+    "inloop",
+    "coding-agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "cli"
+  ],
+  "homepage": "https://ethiccode.in/inloop/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EthicCodeTech/inloop-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/EthicCodeTech/inloop-cli/issues"
+  },
+  "license": "Apache-2.0",
+  "author": "EthicCode Technologies (https://ethiccode.in)",
+  "type": "module",
+  "bin": {
+    "inloop": "bin/inloop.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "NOTICE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node test/all.mjs"
+  }
+}
